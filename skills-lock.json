@@ -2,7 +2,7 @@
   "version": 1,
   "upstream": {
     "repository": "https://github.com/mattpocock/skills.git",
-    "revision": "6654f6b60cd9d5be8b54c6fafe44346dabeb3b76"
+    "revision": "c55ee46073ed923f86ce59a5eb3b6d895095d1b7"
   },
   "skills": {
     "ask-matt": {
@@ -69,6 +69,10 @@
       "path": "skills/misc/migrate-to-shoehorn",
       "sha256": "5855aeaa25a77ab35a6b20c93a37948f414aeb46aa21d5c4645f461b0ed69f07"
     },
+    "pr": {
+      "path": "skills/in-progress/pr",
+      "sha256": "1a6e30548bede53975cad01eb698e4c7573af067a0ca11bcb1c42a13b1878556"
+    },
     "prototype": {
       "path": "skills/engineering/prototype",
       "sha256": "88fdf8ccbd9a7650a8908673b258f3ee45064b0a3036f16bd91f810d95dd3c21"
@@ -83,7 +87,7 @@
     },
     "retro": {
       "path": "skills/in-progress/retro",
-      "sha256": "0130147496066780ed03e1f9bedc17b64b754009caf711dc2e79d8ca0ff1aba1"
+      "sha256": "48c9c6519004a4813c53e04c8f2f9bdd95a9a86a9b7004555afbf76513ed3905"
     },
     "scaffold-exercises": {
       "path": "skills/misc/scaffold-exercises",
